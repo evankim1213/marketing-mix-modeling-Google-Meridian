@@ -96,7 +96,7 @@ Each stage builds on the previous analysis, connecting technical modeling with b
 
 ### Stage 1 | Exploratory Data Analysis
 
-**[View EDA Notebook](notebooks/01_MMM_Meridian_EDA.ipynb)**
+**[01 | Exploratory Data Analysis](notebooks/01_MMM_Meridian_EDA.ipynb)**
 
 The analysis begins by examining the dataset and understanding the relationships among revenue, media activity, and non-media factors.
 
@@ -112,7 +112,7 @@ The objective is to establish a clear understanding of the available data before
 
 ### Stage 2 | Bayesian MMM Development
 
-**[View Bayesian MMM Notebook](notebooks/02_Baysian_MMM.ipynb)**
+**[02 | Bayesian MMM Development](notebooks/02_Baysian_MMM.ipynb)**
 
 The second stage develops and evaluates the Bayesian MMM.
 
@@ -131,7 +131,7 @@ This stage establishes the statistical foundation for evaluating media effective
 
 ### Stage 3 | Final Model Readout
 
-**[View Final Model Readout](notebooks/03_Model_Readout.ipynb)**
+**[03 | Final Model Readout](notebooks/03_Model_Readout.ipynb)**
 
 The final stage translates model outputs into actionable investment insights.
 
@@ -178,7 +178,7 @@ Predictive performance is evaluated using:
 
 The model captures overall revenue levels reasonably well, with greater variability in its ability to explain weekly revenue fluctuations.
 
-![Actual vs. Predicted Revenue](outputs/model_fit.png)
+![Actual vs. Predicted Revenue - Model Fit](outputs/model_fit.png)
 
 ### 3.3 Measurement Reliability
 
@@ -200,17 +200,15 @@ Together, these assessments provide a broader perspective on model reliability a
 
 The initial model estimated media contribution at 21.8% of total revenue, with an overall ROAS of 1.31x.
 
-To better understand the stability of these estimates, the analysis evaluated alternative ROI Prior assumptions while maintaining consistent model specifications.
-
-### Sensitivity Framework
-
-Seven ROI Prior scenarios were evaluated.
-
-The analysis compared:
-
-1. Posterior convergence
+To better understand the stability of these estimates, the analysis evaluated alternative ROI Prior assumptions while maintainingr convergence
 2. Predictive accuracy
-3. Estimated bserved Range |
+3. Estimated media contribution
+4. Posterior ROAS
+5. Model Health and attribution plausibility
+
+### Key Results
+
+| Metric | Observed Range |
 |---|---|
 | ROI Prior Mean | 1.83x–30x |
 | Model R² | 0.3459–0.3595 |
