@@ -1,0 +1,12 @@
+{
+    "model_name": "Ultra_Optimistic_8x",
+    "roi_prior_mean": 8.0,
+    "roi_prior_scale": 0.9,
+    "media_prior_type": "roi",
+    "media_effects_dist": "log_normal",
+    "hill_before_adstock": false,
+    "max_lag": 8,
+    "knots": null,
+    "dataset": "national_all_channels.csv",
+    "kpi_type": "non_revenue"
+}
