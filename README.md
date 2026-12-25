@@ -495,7 +495,9 @@ pip install -r requirements.txt
 ### Recommended Review Sequence
 
 [01 | Exploratory Data Analysis](notebooks/01_MMM_Meridian_EDA.ipynb)
+
 [02 | Bayesian MMM](notebooks/02_Baysian_MMM.ipynb)
+
 [03 | Final Model Readout](notebooks/03_Model_Readout.ipynb)
 
 The final readout restores the selected model using saved posterior samples, avoiding the need to repeat computationally intensive MCMC sampling.
