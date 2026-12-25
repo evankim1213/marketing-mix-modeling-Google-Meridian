@@ -285,7 +285,7 @@ The selected model estimates that paid media accounts for approximately one-thir
 | Incremental Paid Media Revenue | $435M (33.0%) |
 | Overall Media ROAS | 1.98x |
 
-outputs/Contribution_by_baseline_media.png
+![Revenue Contribution by Baseline and Media](outputs/Contribution_by_baseline_media.png)
 
 ### Channel-Level Effectiveness
 
@@ -321,7 +321,7 @@ Media Response Curves estimate how incremental revenue changes as advertising in
 
 The selected model indicates diminishing marginal returns across all five channels.
 
-outputs/media_response_curve.png
+![Media Response Curves](outputs/media_response_curve.png)
 
 ### Marginal ROAS Analysis
 
@@ -339,7 +339,7 @@ At current spending levels:
 | Channel4 | 0.70x |
 | Channel3 | 0.67x |
 
-outputs/marginal_response_cruves.png
+![Marginal ROAS Curves](outputs/marginal_response_cruves.png)
 
 ### Business Implications
 
@@ -385,7 +385,7 @@ The optimization uses channel-specific spending boundaries informed by modeled r
 | Estimated Revenue Lift | +$5.20M |
 | Relative Improvement | +1.20% |
 
-outputs/budget_optimization_before_after.png
+![Budget Optimization Before and After](outputs/budget_optimization_before_after.png)
 
 ### Allocation Insights
 
